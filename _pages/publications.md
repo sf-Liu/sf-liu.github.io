@@ -3,10 +3,10 @@ layout: page
 permalink: /publications/
 title: Publications & Patents
 nav: publications 
-description: <nobr>*</nobr> denotes equal contribution or joint lead authorship.
+description: #<nobr>*</nobr> denotes equal contribution or joint lead authorship.
 nav: true
 nav_order: 1
-years: [2026, 2025, 2023, 2020]
+years: [2027, 2025, 2023, 2020]
 ---
 
 {% include bib_search.liquid %}

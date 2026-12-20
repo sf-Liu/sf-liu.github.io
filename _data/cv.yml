@@ -9,7 +9,7 @@
 - title: Research Areas
   type: list
   contents:
-  - '<strong>Computer Vision</strong>: Depth Estimation, 3D reconstruction, Vision Language Modles (VLM)'
+  - '<strong>Computer Vision</strong>: Depth Estimation, 3D reconstruction, Vision Language Modles (VLM), Inference Acceleration'
   - '<strong>Digital Images Processing</strong>: RGB Images, Magnetic Resonance Images (MRI), Hyperspectrum Images (HSI)'
   - '<strong>Edge AI</strong>: Light-weight Model Design, Model Optimization, Software-hardware Codesign'
 
@@ -88,12 +88,13 @@
   type: edu-no-icon
   contents:
   - title: 'Efficient Streaming 3D Reconstruction with XR devices '
-    year: Oct. 2024 - Present
+    year: Oct. 2024 - Dec. 2026
     location: ILLIXR (Illinois Extended Reality) Lab | UIUC, IL & UC Irvine, CA
     description:
-      - Proposed a reconstruction-aware, backbone-agnostic memory bank for VGGT-style 3D reconstruction  with scene-token similarity to keep informative frames and drop redundant ones.
-      - Matched full-sequence accuracy using only about 3% of frames, enabled 540-frame reconstruction on a single 24GB GPU (vs.over 60GB), and cut StreamVGGT latency and peak memory by 4$\times$.
-      - Submitted one paper under review at ICLR 2027.
+      - Developed Reconstruction-Aware Memory Bank (RAMB), a plug-and-play framework for efficient long-sequence 3D reconstruction, enabling architecture-agnostic context reduction across VGGT-style backbones.
+      - Designed a lightweight Rank Model trained with downstream reconstruction outcomes, combined with scene-token similarity, to identify high-utility frames and eliminate redundant context.
+      - Achieved 4$\times$ speedup on StreamVGGT with only 8.7% KV cache, and enabled 540-frame VGGT-$\Omega$ reconstruction on a 24 GB GPU with 2.45$\times$ speedup.
+      - Published one paper to <strong>ICLR 2027</strong>
 
   - title: 'Efficient Depth Estimation with Meta Glasses '
     year: Mar. 2023 - Nov. 2025

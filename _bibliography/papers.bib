@@ -1,14 +1,14 @@
 ---
 ---
 
-@eprint{mbvggt,
-  author    = {Liu<nobr><em>*</em></nobr>, Yongfan and Tian<nobr><em>*</em></nobr>, Boyuan and  Singh, Rahul and Adve, Sarita and Kwon, Hyoukjun},
+@inproceedings{RAMB,
+  author    = {Liu, Yongfan and Tian, Boyuan and  Singh, Rahul and Adve, Sarita and Kwon, Hyoukjun},
   title     = {Fast and stable long-context 3D reconstruction using Recon-Aware Memory Bank},
-  booktitle = {Under Review of ICLR 2027},
-  year      = {2026},
-  abbr      = {arXiv},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  abbr      = {ICLR},
   selected  = {true},
-  icon      = {/assets/img/pub/topk_avg.png},
+  icon      = {/assets/img/pub/ramb_bridge.svg},
   html      = {https://openreview.net/forum?id=wUTPgpMcL7},
   abstract  = {Feed-forward 3D reconstruction models such as VGGT provide high-quality geometry and camera estimation without per-scene optimization, but scaling them to long visual sequences remains challenging. Dense models incur quadratic attention computation as context grows, while streaming variants still accumulate increasingly large historical context. We argue that efficient context reduction should be both reconstruction-aware and architecture-decoupled: selected frames should preserve downstream reconstruction quality without relying on backbone-specific cache or attention structures. To this end, we introduce Reconstruction-Aware Memory Bank (RAMB), a plug-in framework that uses frame-associated scene tokens as a common representation across VGGT-style backbones. RAMB combines a lightweight Rank Model trained with downstream reconstruction outcomes to identify high-utility frames with scene-token similarity to retain complementary observations and remove redundant context. 
   

@@ -6,7 +6,7 @@ subtitle: PhD Candidate @ University of California, Irvine
 
 profile:
   align: left
-  image: my_pic.jpg
+  image: my_pic1.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <div style="text-align: center;">
@@ -34,11 +34,11 @@ latest_posts:
 ## Hi, I’m glad you’re here.
 I'm currently a Ph.D. candidate in Computer Engineering at the [University of California, Irvine](https://uci.edu/), with a research focus on computer vision and edge computing. My work spans depth estimation, streaming 3D reconstruction, vision–language models (VLMs), speculative decoding for large language models, and efficient model deployment on Qualcomm and NVIDIA platforms.
 
-My research aims to extend advanced computer vision capabilities to AR/VR and XR devices. I am a first-author on multiple publications, including work submitted to ***CVPR***, where I applied quantization and hardware-aware optimization techniques to achieve real-time depth estimation on mobile devices. Through these projects, I have developed strong expertise in software–hardware co-design.
+My research aims to extend advanced computer vision capabilities to AR/VR and XR devices. I am a first-author on multiple publications, including work accepted by ***ICLR***, where I developed a general-purpose, plug-in module for feed-forward 3D reconstruction models in the VGGT family, enabling more efficient inference by reducing computational costs directly at the input stage. And the work accepted by ***CVPR***, where I applied quantization and hardware-aware model structure optimization techniques to achieve real-time depth estimation on mobile devices.
 
 My recent work focuses on 3D reconstruction for XR scenarios, particularly addressing out-of-memory challenges in long-context video processing through a graph-based memory bank design. In parallel, I am working on air quality estimation using hyperspectral imagery, leveraging vision–language models (VLM) for multi-modal environmental sensing.
 
-Most recently, I interned at **[Samsung Research America](https://sra.samsung.com/)** in Mountain View with the XR Platform Team, where I developed a compact, spatially-aware vision-language model that understands golf swings from AR-glasses video. Previously, I interned at **[NIO](https://www.nio.com/)** (an electric vehicle manufacturer) in San Jose, where I worked on speculative decoding for large language models and deployed them on automotive-grade computing platforms.
+Most recently, I interned at **[Samsung Research America](https://sra.samsung.com/)** in Mountain View with the XR Platform Team, where I developed a compact, spatially-aware vision-language model that understands golf swings from AR-glasses egocentric video. Previously, I interned at **[NIO](https://www.nio.com/)** (an electric vehicle manufacturer) in San Jose, where I worked on speculative decoding for large language models and deployed them on automotive-grade computing platforms.
 
 ***I am currently seeking fulltime opportunities for 2027.***
 
