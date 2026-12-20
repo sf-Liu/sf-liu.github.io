@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications-amp-patents",
           title: "Publications &amp; Patents",
-          description: "* denotes equal contribution or joint lead authorship.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
