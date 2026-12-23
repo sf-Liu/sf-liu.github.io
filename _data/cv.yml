@@ -9,8 +9,8 @@
 - title: Research Areas
   type: list
   contents:
-  - '<strong>Computer Vision</strong>: Depth Estimation, 3D reconstruction, Vision Language Modles (VLM), Inference Acceleration'
-  - '<strong>Digital Images Processing</strong>: RGB Images, Magnetic Resonance Images (MRI), Hyperspectrum Images (HSI)'
+  - '<strong>Computer Vision</strong>: Depth Estimation, 3D reconstruction, Vision Language Models (VLM), Inference Acceleration'
+  - '<strong>Digital Image Processing</strong>: RGB Images, Magnetic Resonance Images (MRI), Hyperspectral Images (HSI)'
   - '<strong>Edge AI</strong>: Light-weight Model Design, Model Optimization, Software-hardware Codesign'
 
 - title: Technical Skills
@@ -38,12 +38,12 @@
     - title: RWTH Aachen
       # institution: Southeast University
       year: 2018
-      location: Achen, Germany
+      location: Aachen, Germany
       icon: /assets/img/rwth.jpg
       description:
         - Germany Smart Industrial 4.0 Winter Camps Study Project
 
-    - title: Southeast University - Bachelor (Hornor) of Computer Science and Technology
+    - title: Southeast University - Bachelor (Honor) of Computer Science and Technology
       # institution: Southeast University
       year: 2016 - 2020 
       location: Nanjing, China
@@ -101,14 +101,14 @@
     location: Intelligent System Architecture Laboratory | UC Irvine, CA
     description:
       - 'Proposed hardware-friendly novel efficient model with MultiHead Cost Volume, decreased inference latency by 7%
-        and decreased error rate by 17% comparing with previous model'
+        and decreased error rate by 17% compared with the previous model'
       - 'Proposed Rectification Positional Encoding (RPE) to enable fast online stereo rectification, reducing inference 
         latency by 43% and lowering the overall pipeline error rate by 42%.'
       - 'Implemented models with cross-compiling and quantization skills on Qualcomm Snapdragon devices, Nvidia Orin
         Jetson, and next-generation AR glasses, Aria' 
       - Published one paper to <strong>CVPR 2025</strong>
 
-  - title: 'Air quality prediction with hyperspectrum images by SmolVLM '
+  - title: 'Air quality prediction with hyperspectral images by SmolVLM '
     year: 'Nov. 2025 - Present'
     location: Irvine Vision Laboratory | UC Irvine, CA
     description:
